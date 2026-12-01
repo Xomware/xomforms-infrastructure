@@ -17,7 +17,6 @@ locals {
   # lambdas/common/constants.py reads).
   lambda_variables = {
     APP_NAME             = var.app_name
-    DYNAMODB_KMS_ALIAS   = aws_kms_alias.dynamodb.name
     POLLS_TABLE_NAME     = aws_dynamodb_table.polls.id
     RESPONSES_TABLE_NAME = aws_dynamodb_table.responses.id
     POLLS_CREATOR_INDEX  = "creatorEmail-createdAt-index"

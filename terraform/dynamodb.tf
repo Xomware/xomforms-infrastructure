@@ -12,8 +12,7 @@ resource "aws_dynamodb_table" "polls" {
   hash_key                    = "pollId"
 
   server_side_encryption {
-    enabled     = true
-    kms_key_arn = aws_kms_alias.dynamodb.target_key_arn
+    enabled = false
   }
 
   point_in_time_recovery {
@@ -69,8 +68,7 @@ resource "aws_dynamodb_table" "responses" {
   range_key                   = "respondentKey"
 
   server_side_encryption {
-    enabled     = true
-    kms_key_arn = aws_kms_alias.dynamodb.target_key_arn
+    enabled = false
   }
 
   point_in_time_recovery {
